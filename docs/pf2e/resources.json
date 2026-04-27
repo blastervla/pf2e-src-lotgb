@@ -1,0 +1,2584 @@
+{
+  "resources": [
+    {
+      "id": "brewer_s_regret__lotgb_",
+      "name": "Brewer's Regret",
+      "path": "resources/item_brewer_s_regret_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.135133+00:00"
+    },
+    {
+      "id": "support__lotgb_",
+      "name": "Support",
+      "path": "resources/item_support_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.201244+00:00"
+    },
+    {
+      "id": "plague_mask__lotgb_",
+      "name": "Plague Mask",
+      "path": "resources/item_plague_mask_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.169694+00:00"
+    },
+    {
+      "id": "feat_cunning_tinker__lotgb_",
+      "name": "Cunning Tinker",
+      "path": "resources/feat_cunning_tinker_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_quadruped__lotgb_",
+      "name": "Quadruped",
+      "path": "resources/feat_quadruped_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_histrionic_injury__lotgb_",
+      "name": "Histrionic Injury",
+      "path": "resources/feat_histrionic_injury_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "follypops_hotpops__lotgb_",
+      "name": "Follypops (Hotpops)",
+      "path": "resources/item_follypops_hotpops_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.158406+00:00"
+    },
+    {
+      "id": "high_grade_inubrix_weapon__lotgb_",
+      "name": "High-grade Inubrix Weapon",
+      "path": "resources/item_high_grade_inubrix_weapon_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.166358+00:00"
+    },
+    {
+      "id": "greater_cold_comfort__lotgb_",
+      "name": "Greater Cold Comfort",
+      "path": "resources/item_greater_cold_comfort_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.139354+00:00"
+    },
+    {
+      "id": "lesser_sulfur_bomb__lotgb_",
+      "name": "Lesser Sulfur Bomb",
+      "path": "resources/item_lesser_sulfur_bomb_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.199702+00:00"
+    },
+    {
+      "id": "pummeling_snare__lotgb_",
+      "name": "Pummeling Snare",
+      "path": "resources/item_pummeling_snare_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.179065+00:00"
+    },
+    {
+      "id": "lesser_dread__lotgb_",
+      "name": "Lesser Dread",
+      "path": "resources/item_lesser_dread_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.150504+00:00"
+    },
+    {
+      "id": "wand_of_fey_flames__lotgb_",
+      "name": "Wand of Fey Flames",
+      "path": "resources/item_wand_of_fey_flames_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.209085+00:00"
+    },
+    {
+      "id": "blindpepper_bolt__lotgb_",
+      "name": "Blindpepper Bolt",
+      "path": "resources/item_blindpepper_bolt_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.134169+00:00"
+    },
+    {
+      "id": "standard_grade_noqual_armor__lotgb_",
+      "name": "Standard-grade Noqual Armor",
+      "path": "resources/item_standard_grade_noqual_armor_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.174513+00:00"
+    },
+    {
+      "id": "impenetrable_swarmsuit__lotgb_",
+      "name": "Impenetrable Swarmsuit",
+      "path": "resources/item_impenetrable_swarmsuit_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.202120+00:00"
+    },
+    {
+      "id": "feat_wash_out__lotgb_",
+      "name": "Wash Out",
+      "path": "resources/feat_wash_out_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_lingering_flames__lotgb_",
+      "name": "Lingering Flames",
+      "path": "resources/feat_lingering_flames_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "surprise_doll__lotgb_",
+      "name": "Surprise Doll",
+      "path": "resources/item_surprise_doll_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.146506+00:00"
+    },
+    {
+      "id": "hollow_puzzle_box_level_0__lotgb_",
+      "name": "Hollow Puzzle Box; Level 0+",
+      "path": "resources/item_hollow_puzzle_box;_level_0+_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.179902+00:00"
+    },
+    {
+      "id": "skyrider_sword__lotgb_",
+      "name": "Skyrider Sword",
+      "path": "resources/item_skyrider_sword_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.190837+00:00"
+    },
+    {
+      "id": "major_impossible_cake__lotgb_",
+      "name": "Major Impossible Cake",
+      "path": "resources/item_major_impossible_cake_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.162381+00:00"
+    },
+    {
+      "id": "toy_poppet__lotgb_",
+      "name": "Toy Poppet",
+      "path": "resources/heritage_toy_poppet_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "pickpocket_s_tailoring__lotgb_",
+      "name": "Pickpocket's Tailoring",
+      "path": "resources/item_pickpocket_s_tailoring_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.176487+00:00"
+    },
+    {
+      "id": "feat_captivating_intensity__lotgb_",
+      "name": "Captivating Intensity",
+      "path": "resources/feat_captivating_intensity_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "greater_queasy_lantern__lotgb_",
+      "name": "Greater Queasy Lantern",
+      "path": "resources/item_greater_queasy_lantern_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.180758+00:00"
+    },
+    {
+      "id": "complex_puzzle_box__lotgb_",
+      "name": "Complex Puzzle Box",
+      "path": "resources/item_complex_puzzle_box_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.179465+00:00"
+    },
+    {
+      "id": "djezet_alloy_ingot__lotgb_",
+      "name": "Djezet Alloy Ingot",
+      "path": "resources/item_djezet_alloy_ingot_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.143283+00:00"
+    },
+    {
+      "id": "feat_impossible_gossip__lotgb_",
+      "name": "Impossible Gossip",
+      "path": "resources/feat_impossible_gossip_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "spring_loaded_net_launcher__lotgb_",
+      "name": "Spring-loaded Net Launcher",
+      "path": "resources/item_spring_loaded_net_launcher_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.192881+00:00"
+    },
+    {
+      "id": "greater_eye_of_the_unseen__lotgb_",
+      "name": "Greater Eye Of The Unseen",
+      "path": "resources/item_greater_eye_of_the_unseen_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.155053+00:00"
+    },
+    {
+      "id": "chopping_evisceration_snare__lotgb_",
+      "name": "Chopping Evisceration Snare",
+      "path": "resources/item_chopping_evisceration_snare_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.137724+00:00"
+    },
+    {
+      "id": "feat_reactive_charm__lotgb_",
+      "name": "Reactive Charm",
+      "path": "resources/feat_reactive_charm_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "silencing_ammunition__lotgb_",
+      "name": "Silencing Ammunition",
+      "path": "resources/item_silencing_ammunition_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.189131+00:00"
+    },
+    {
+      "id": "brilliant_rapier__lotgb_",
+      "name": "Brilliant Rapier",
+      "path": "resources/item_brilliant_rapier_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.135826+00:00"
+    },
+    {
+      "id": "coin_of_comfort__lotgb_",
+      "name": "Coin of Comfort",
+      "path": "resources/item_coin_of_comfort_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.138525+00:00"
+    },
+    {
+      "id": "air_bladder__lotgb_",
+      "name": "Air Bladder",
+      "path": "resources/item_air_bladder_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.128352+00:00"
+    },
+    {
+      "id": "quick_runner_s_shirt__lotgb_",
+      "name": "Quick Runner's Shirt",
+      "path": "resources/item_quick_runner_s_shirt_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.181013+00:00"
+    },
+    {
+      "id": "transposition_ammunition__lotgb_",
+      "name": "Transposition Ammunition",
+      "path": "resources/item_transposition_ammunition_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.204760+00:00"
+    },
+    {
+      "id": "doll__lotgb_",
+      "name": "Doll",
+      "path": "resources/item_doll_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.146294+00:00"
+    },
+    {
+      "id": "feat_wrestler_dedication__lotgb_",
+      "name": "Wrestler Dedication",
+      "path": "resources/feat_wrestler_dedication_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "standard_grade_abysium_buckler__lotgb_",
+      "name": "Standard-grade Abysium Buckler",
+      "path": "resources/item_standard_grade_abysium_buckler_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.127080+00:00"
+    },
+    {
+      "id": "powder__lotgb_",
+      "name": "Powder",
+      "path": "resources/item_powder_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.178402+00:00"
+    },
+    {
+      "id": "feat_scaling_poppet__lotgb_",
+      "name": "Scaling Poppet",
+      "path": "resources/feat_scaling_poppet_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "greater_dinosaur_boots__lotgb_",
+      "name": "Greater Dinosaur Boots",
+      "path": "resources/item_greater_dinosaur_boots_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.142003+00:00"
+    },
+    {
+      "id": "ball__lotgb_",
+      "name": "Ball",
+      "path": "resources/item_ball_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.131008+00:00"
+    },
+    {
+      "id": "feat_nothing_but_fluff__lotgb_",
+      "name": "Nothing But Fluff",
+      "path": "resources/feat_nothing_but_fluff_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_agile_hand__lotgb_",
+      "name": "Agile Hand",
+      "path": "resources/feat_agile_hand_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "horned_hand_rests__lotgb_",
+      "name": "Horned Hand Rests",
+      "path": "resources/item_horned_hand_rests_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.160852+00:00"
+    },
+    {
+      "id": "recovery_bladder__lotgb_",
+      "name": "Recovery Bladder",
+      "path": "resources/item_recovery_bladder_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.182810+00:00"
+    },
+    {
+      "id": "sneezing_powder__lotgb_",
+      "name": "Sneezing Powder",
+      "path": "resources/item_sneezing_powder_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.191683+00:00"
+    },
+    {
+      "id": "abysium_ingot__lotgb_",
+      "name": "Abysium Ingot",
+      "path": "resources/item_abysium_ingot_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.124836+00:00"
+    },
+    {
+      "id": "wet_shock_snare__lotgb_",
+      "name": "Wet Shock Snare",
+      "path": "resources/item_wet_shock_snare_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.218679+00:00"
+    },
+    {
+      "id": "feat_swimming_poppet__lotgb_",
+      "name": "Swimming Poppet",
+      "path": "resources/feat_swimming_poppet_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "major_staff_of_final_rest__lotgb_",
+      "name": "Major Staff of Final Rest",
+      "path": "resources/item_major_staff_of_final_rest_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.195039+00:00"
+    },
+    {
+      "id": "dragon_s_breath_4th_level_spell__lotgb_",
+      "name": "Dragon's Breath (4th-level Spell)",
+      "path": "resources/item_dragon_s_breath_4th_level_spell_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.148893+00:00"
+    },
+    {
+      "id": "high_grade_abysium_shield__lotgb_",
+      "name": "High-grade Abysium Shield",
+      "path": "resources/item_high_grade_abysium_shield_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.127729+00:00"
+    },
+    {
+      "id": "magical_hearing_aids__lotgb_",
+      "name": "Magical Hearing Aids",
+      "path": "resources/item_magical_hearing_aids_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.167782+00:00"
+    },
+    {
+      "id": "switchscythe__lotgb_",
+      "name": "Switchscythe",
+      "path": "resources/weapon_switchscythe_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_disk_rider__lotgb_",
+      "name": "Disk Rider",
+      "path": "resources/feat_disk_rider_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_surrounding_flames__lotgb_",
+      "name": "Surrounding Flames",
+      "path": "resources/feat_surrounding_flames_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "standard_grade_djezet_weapon__lotgb_",
+      "name": "Standard-grade Djezet Weapon",
+      "path": "resources/item_standard_grade_djezet_weapon_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.145886+00:00"
+    },
+    {
+      "id": "wishborn_poppet__lotgb_",
+      "name": "Wishborn Poppet",
+      "path": "resources/heritage_wishborn_poppet_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "moderate_wardrobe_stone__lotgb_",
+      "name": "Moderate Wardrobe Stone",
+      "path": "resources/item_moderate_wardrobe_stone_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.216665+00:00"
+    },
+    {
+      "id": "inubrix_chunk__lotgb_",
+      "name": "Inubrix Chunk",
+      "path": "resources/item_inubrix_chunk_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.162960+00:00"
+    },
+    {
+      "id": "energy_robe_of_cold__lotgb_",
+      "name": "Energy Robe Of Cold",
+      "path": "resources/item_energy_robe_of_cold_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.152808+00:00"
+    },
+    {
+      "id": "feat_expert_captivator_spellcasting__lotgb_",
+      "name": "Expert Captivator Spellcasting",
+      "path": "resources/feat_expert_captivator_spellcasting_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "deathless__lotgb_",
+      "name": "Deathless",
+      "path": "resources/item_deathless_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.141265+00:00"
+    },
+    {
+      "id": "dragon_s_crest__lotgb_",
+      "name": "Dragon's Crest",
+      "path": "resources/item_dragon_s_crest_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.150080+00:00"
+    },
+    {
+      "id": "noqual_chunk__lotgb_",
+      "name": "Noqual Chunk",
+      "path": "resources/item_noqual_chunk_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.172838+00:00"
+    },
+    {
+      "id": "impossible_cake__lotgb_",
+      "name": "Impossible Cake",
+      "path": "resources/item_impossible_cake_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.161829+00:00"
+    },
+    {
+      "id": "high_grade_djezet_weapon__lotgb_",
+      "name": "High-grade Djezet Weapon",
+      "path": "resources/item_high_grade_djezet_weapon_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.146110+00:00"
+    },
+    {
+      "id": "greater_arctic_vigor__lotgb_",
+      "name": "Greater Arctic Vigor",
+      "path": "resources/item_greater_arctic_vigor_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.130753+00:00"
+    },
+    {
+      "id": "windup_poppet__lotgb_",
+      "name": "Windup Poppet",
+      "path": "resources/heritage_windup_poppet_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "simple_puzzle_box__lotgb_",
+      "name": "Simple Puzzle Box",
+      "path": "resources/item_simple_puzzle_box_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.179269+00:00"
+    },
+    {
+      "id": "paint_set__lotgb_",
+      "name": "Paint Set",
+      "path": "resources/item_paint_set_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.175392+00:00"
+    },
+    {
+      "id": "stone_circle__lotgb_",
+      "name": "Stone Circle",
+      "path": "resources/item_stone_circle_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.198628+00:00"
+    },
+    {
+      "id": "feat_soaring_poppet__lotgb_",
+      "name": "Soaring Poppet",
+      "path": "resources/feat_soaring_poppet_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "hosteling_statuette__lotgb_",
+      "name": "Hosteling Statuette",
+      "path": "resources/item_hosteling_statuette_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.161125+00:00"
+    },
+    {
+      "id": "wheel_spikes__lotgb_",
+      "name": "Wheel Spikes",
+      "path": "resources/item_wheel_spikes_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.219079+00:00"
+    },
+    {
+      "id": "wand_of_thundering_echoes_4th_level_spell__lotgb_",
+      "name": "Wand of Thundering Echoes (4th-level Spell)",
+      "path": "resources/item_wand_of_thundering_echoes_4th_level_spell_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.213047+00:00"
+    },
+    {
+      "id": "wig_of_holding__lotgb_",
+      "name": "Wig of Holding",
+      "path": "resources/item_wig_of_holding_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.219658+00:00"
+    },
+    {
+      "id": "feat_aerial_piledriver__lotgb_",
+      "name": "Aerial Piledriver",
+      "path": "resources/feat_aerial_piledriver_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "high_grade_inubrix_armor__lotgb_",
+      "name": "High-grade Inubrix Armor",
+      "path": "resources/item_high_grade_inubrix_armor_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.164681+00:00"
+    },
+    {
+      "id": "feat_volatile_grease__lotgb_",
+      "name": "Volatile Grease",
+      "path": "resources/feat_volatile_grease_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "basic_hearing_aid__lotgb_",
+      "name": "Basic Hearing Aid",
+      "path": "resources/item_basic_hearing_aid_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.131918+00:00"
+    },
+    {
+      "id": "feat_harmless_doll__lotgb_",
+      "name": "Harmless Doll",
+      "path": "resources/feat_harmless_doll_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "high_grade_djezet_armor__lotgb_",
+      "name": "High-grade Djezet Armor",
+      "path": "resources/item_high_grade_djezet_armor_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.144613+00:00"
+    },
+    {
+      "id": "impulse_control__lotgb_",
+      "name": "Impulse Control",
+      "path": "resources/item_impulse_control_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.162564+00:00"
+    },
+    {
+      "id": "shifter_prosthesis__lotgb_",
+      "name": "Shifter Prosthesis",
+      "path": "resources/item_shifter_prosthesis_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.185691+00:00"
+    },
+    {
+      "id": "energy_robe_of_fire__lotgb_",
+      "name": "Energy Robe Of Fire",
+      "path": "resources/item_energy_robe_of_fire_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.152580+00:00"
+    },
+    {
+      "id": "standard_grade_inubrix_buckler__lotgb_",
+      "name": "Standard-grade Inubrix Buckler",
+      "path": "resources/item_standard_grade_inubrix_buckler_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.164989+00:00"
+    },
+    {
+      "id": "greater_staff_of_the_dreamlands__lotgb_",
+      "name": "Greater Staff Of The Dreamlands",
+      "path": "resources/item_greater_staff_of_the_dreamlands_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.196297+00:00"
+    },
+    {
+      "id": "dragon_s_breath_8th_level_spell__lotgb_",
+      "name": "Dragon's Breath (8th-level Spell)",
+      "path": "resources/item_dragon_s_breath_8th_level_spell_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.149574+00:00"
+    },
+    {
+      "id": "clockwork_heels__lotgb_",
+      "name": "Clockwork Heels",
+      "path": "resources/item_clockwork_heels_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.138044+00:00"
+    },
+    {
+      "id": "feat_barrier_shield__lotgb_",
+      "name": "Barrier Shield",
+      "path": "resources/feat_barrier_shield_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "high_grade_noqual_buckler__lotgb_",
+      "name": "High-grade Noqual Buckler",
+      "path": "resources/armor_high_grade_noqual_buckler_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:46.611178+00:00"
+    },
+    {
+      "id": "wheel_blades__lotgb_",
+      "name": "Wheel Blades",
+      "path": "resources/item_wheel_blades_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.218880+00:00"
+    },
+    {
+      "id": "captivator__lotgb_",
+      "name": "Captivator",
+      "path": "resources/archetype_captivator_lotgb.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "wand_of_thundering_echoes_8th_level_spell__lotgb_",
+      "name": "Wand of Thundering Echoes (8th-level Spell)",
+      "path": "resources/item_wand_of_thundering_echoes_8th_level_spell_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.215693+00:00"
+    },
+    {
+      "id": "silkspinner_s_shield__lotgb_",
+      "name": "Silkspinner's Shield",
+      "path": "resources/item_silkspinner_s_shield_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.190035+00:00"
+    },
+    {
+      "id": "folding_boat__lotgb_",
+      "name": "Folding Boat",
+      "path": "resources/item_folding_boat_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.157580+00:00"
+    },
+    {
+      "id": "standard_grade_inubrix_armor__lotgb_",
+      "name": "Standard-grade Inubrix Armor",
+      "path": "resources/item_standard_grade_inubrix_armor_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.164490+00:00"
+    },
+    {
+      "id": "high_grade_inubrix_object__lotgb_",
+      "name": "High-grade Inubrix Object",
+      "path": "resources/item_high_grade_inubrix_object_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.164279+00:00"
+    },
+    {
+      "id": "silhouette_cloak__lotgb_",
+      "name": "Silhouette Cloak",
+      "path": "resources/item_silhouette_cloak_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.189662+00:00"
+    },
+    {
+      "id": "duelist_s_beacon__lotgb_",
+      "name": "Duelist's Beacon",
+      "path": "resources/item_duelist_s_beacon_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.151644+00:00"
+    },
+    {
+      "id": "enhanced_hearing_aids__lotgb_",
+      "name": "Enhanced Hearing Aids",
+      "path": "resources/item_enhanced_hearing_aids_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.153592+00:00"
+    },
+    {
+      "id": "major_paired_runes__lotgb_",
+      "name": "Major Paired Runes",
+      "path": "resources/item_major_paired_runes_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.176032+00:00"
+    },
+    {
+      "id": "harmonic_hauberk__lotgb_",
+      "name": "Harmonic Hauberk",
+      "path": "resources/armor_harmonic_hauberk_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:46.611178+00:00"
+    },
+    {
+      "id": "greater_fire_and_iceberg__lotgb_",
+      "name": "Greater Fire And Iceberg",
+      "path": "resources/item_greater_fire_and_iceberg_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.156496+00:00"
+    },
+    {
+      "id": "moderate_sulfur_bomb__lotgb_",
+      "name": "Moderate Sulfur Bomb",
+      "path": "resources/item_moderate_sulfur_bomb_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.200028+00:00"
+    },
+    {
+      "id": "chair_storage__lotgb_",
+      "name": "Chair Storage",
+      "path": "resources/item_chair_storage_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.137579+00:00"
+    },
+    {
+      "id": "prismatic_plate__lotgb_",
+      "name": "Prismatic Plate",
+      "path": "resources/armor_prismatic_plate_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:46.611178+00:00"
+    },
+    {
+      "id": "mithral_waffle_iron__lotgb_",
+      "name": "Mithral Waffle Iron",
+      "path": "resources/item_mithral_waffle_iron_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.208320+00:00"
+    },
+    {
+      "id": "staff_of_the_dreamlands__lotgb_",
+      "name": "Staff Of The Dreamlands",
+      "path": "resources/item_staff_of_the_dreamlands_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.195723+00:00"
+    },
+    {
+      "id": "feat_choking_smoke__lotgb_",
+      "name": "Choking Smoke",
+      "path": "resources/feat_choking_smoke_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "eye_of_the_unseen__lotgb_",
+      "name": "Eye Of The Unseen",
+      "path": "resources/item_eye_of_the_unseen_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.154703+00:00"
+    },
+    {
+      "id": "feat_animate_net__lotgb_",
+      "name": "Animate Net",
+      "path": "resources/feat_animate_net_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "fanged__lotgb_",
+      "name": "Fanged",
+      "path": "resources/item_fanged_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.155654+00:00"
+    },
+    {
+      "id": "greater_dragon_s_blood_pudding__lotgb_",
+      "name": "Greater Dragon's Blood Pudding",
+      "path": "resources/item_greater_dragon_s_blood_pudding_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.147826+00:00"
+    },
+    {
+      "id": "high_grade_abysium_buckler__lotgb_",
+      "name": "High-grade Abysium Buckler",
+      "path": "resources/item_high_grade_abysium_buckler_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.127500+00:00"
+    },
+    {
+      "id": "big_rock_bullet__lotgb_",
+      "name": "Big Rock Bullet",
+      "path": "resources/item_big_rock_bullet_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.132330+00:00"
+    },
+    {
+      "id": "thundermace__lotgb_",
+      "name": "Thundermace",
+      "path": "resources/weapon_thundermace_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "moderate_dread__lotgb_",
+      "name": "Moderate Dread",
+      "path": "resources/item_moderate_dread_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.150644+00:00"
+    },
+    {
+      "id": "basic_crutch__lotgb_",
+      "name": "Basic Crutch",
+      "path": "resources/item_basic_crutch_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.131523+00:00"
+    },
+    {
+      "id": "rending_snare__lotgb_",
+      "name": "Rending Snare",
+      "path": "resources/item_rending_snare_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.183694+00:00"
+    },
+    {
+      "id": "glittering_snare__lotgb_",
+      "name": "Glittering Snare",
+      "path": "resources/item_glittering_snare_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.160067+00:00"
+    },
+    {
+      "id": "abysium_chunk__lotgb_",
+      "name": "Abysium Chunk",
+      "path": "resources/item_abysium_chunk_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.124376+00:00"
+    },
+    {
+      "id": "stuffed_poppet__lotgb_",
+      "name": "Stuffed Poppet",
+      "path": "resources/heritage_stuffed_poppet_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "high_grade_abysium_object__lotgb_",
+      "name": "High-grade Abysium Object",
+      "path": "resources/item_high_grade_abysium_object_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.125823+00:00"
+    },
+    {
+      "id": "feat_strangle__lotgb_",
+      "name": "Strangle",
+      "path": "resources/feat_strangle_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_toppling_tentacles__lotgb_",
+      "name": "Toppling Tentacles",
+      "path": "resources/feat_toppling_tentacles_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "greater_vexing_vapor__lotgb_",
+      "name": "Greater Vexing Vapor",
+      "path": "resources/item_greater_vexing_vapor_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.206505+00:00"
+    },
+    {
+      "id": "greater_quick_runner_s_shirt__lotgb_",
+      "name": "Greater Quick Runner's Shirt",
+      "path": "resources/item_greater_quick_runner_s_shirt_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.181271+00:00"
+    },
+    {
+      "id": "greater_staff_of_final_rest__lotgb_",
+      "name": "Greater Staff of Final Rest",
+      "path": "resources/item_greater_staff_of_final_rest_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.194477+00:00"
+    },
+    {
+      "id": "envenomed_snare__lotgb_",
+      "name": "Envenomed Snare",
+      "path": "resources/item_envenomed_snare_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.154290+00:00"
+    },
+    {
+      "id": "sky_serpent_bolt__lotgb_",
+      "name": "Sky Serpent Bolt",
+      "path": "resources/item_sky_serpent_bolt_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.190497+00:00"
+    },
+    {
+      "id": "rubber_mask__lotgb_",
+      "name": "Rubber Mask",
+      "path": "resources/item_rubber_mask_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.169869+00:00"
+    },
+    {
+      "id": "waffle_iron__lotgb_",
+      "name": "Waffle Iron",
+      "path": "resources/item_waffle_iron_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.207891+00:00"
+    },
+    {
+      "id": "feat_clinch_strike__lotgb_",
+      "name": "Clinch Strike",
+      "path": "resources/feat_clinch_strike_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "high_grade_inubrix_shield__lotgb_",
+      "name": "High-grade Inubrix Shield",
+      "path": "resources/item_high_grade_inubrix_shield_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.165875+00:00"
+    },
+    {
+      "id": "greater_sulfur_bomb__lotgb_",
+      "name": "Greater Sulfur Bomb",
+      "path": "resources/item_greater_sulfur_bomb_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.200347+00:00"
+    },
+    {
+      "id": "ghost_poppet__lotgb_",
+      "name": "Ghost Poppet",
+      "path": "resources/heritage_ghost_poppet_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "greater_malleable_mixture__lotgb_",
+      "name": "Greater Malleable Mixture",
+      "path": "resources/item_greater_malleable_mixture_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.168899+00:00"
+    },
+    {
+      "id": "elven_branched_spear__lotgb_",
+      "name": "Elven Branched Spear",
+      "path": "resources/weapon_elven_branched_spear_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "scarab_cuirass__lotgb_",
+      "name": "Scarab Cuirass",
+      "path": "resources/armor_scarab_cuirass_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:46.611178+00:00"
+    },
+    {
+      "id": "spell_bastion__lotgb_",
+      "name": "Spell-bastion",
+      "path": "resources/item_spell_bastion_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.192054+00:00"
+    },
+    {
+      "id": "major_fire_and_iceberg__lotgb_",
+      "name": "Major Fire And Iceberg",
+      "path": "resources/item_major_fire_and_iceberg_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.156716+00:00"
+    },
+    {
+      "id": "standard_grade_abysium_armor__lotgb_",
+      "name": "Standard-grade Abysium Armor",
+      "path": "resources/item_standard_grade_abysium_armor_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.126291+00:00"
+    },
+    {
+      "id": "major_staff_of_the_dreamlands__lotgb_",
+      "name": "Major Staff Of The Dreamlands",
+      "path": "resources/item_major_staff_of_the_dreamlands_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.197089+00:00"
+    },
+    {
+      "id": "blast_foot__lotgb_",
+      "name": "Blast Foot",
+      "path": "resources/item_blast_foot_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.133328+00:00"
+    },
+    {
+      "id": "diving_suit__lotgb_",
+      "name": "Diving Suit",
+      "path": "resources/item_diving_suit_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.142243+00:00"
+    },
+    {
+      "id": "high_grade_noqual_shield__lotgb_",
+      "name": "High-grade Noqual Shield",
+      "path": "resources/armor_high_grade_noqual_shield_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:46.611178+00:00"
+    },
+    {
+      "id": "high_grade_siccatite_shield__lotgb_",
+      "name": "High-grade Siccatite Shield",
+      "path": "resources/armor_high_grade_siccatite_shield_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:46.611178+00:00"
+    },
+    {
+      "id": "implacable__lotgb_",
+      "name": "Implacable",
+      "path": "resources/item_implacable_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.161545+00:00"
+    },
+    {
+      "id": "feat_restitch__lotgb_",
+      "name": "Restitch",
+      "path": "resources/feat_restitch_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "portable_gaming_hall__lotgb_",
+      "name": "Portable Gaming Hall",
+      "path": "resources/item_portable_gaming_hall_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.177698+00:00"
+    },
+    {
+      "id": "feat_helpful_poppet__lotgb_",
+      "name": "Helpful Poppet",
+      "path": "resources/feat_helpful_poppet_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_suplex__lotgb_",
+      "name": "Suplex",
+      "path": "resources/feat_suplex_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "high_grade_abysium_armor__lotgb_",
+      "name": "High-grade Abysium Armor",
+      "path": "resources/item_high_grade_abysium_armor_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.126603+00:00"
+    },
+    {
+      "id": "feat_sealed_poppet__lotgb_",
+      "name": "Sealed Poppet",
+      "path": "resources/feat_sealed_poppet_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "singularity_ammunition__lotgb_",
+      "name": "Singularity Ammunition",
+      "path": "resources/item_singularity_ammunition_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.190256+00:00"
+    },
+    {
+      "id": "misdirecting_haversack__lotgb_",
+      "name": "Misdirecting Haversack",
+      "path": "resources/item_misdirecting_haversack_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.171972+00:00"
+    },
+    {
+      "id": "feat_obscured_terrain__lotgb_",
+      "name": "Obscured Terrain",
+      "path": "resources/feat_obscured_terrain_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "mirror_ball_snare__lotgb_",
+      "name": "Mirror-ball Snare",
+      "path": "resources/item_mirror_ball_snare_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.171688+00:00"
+    },
+    {
+      "id": "exquisite_surprise_doll__lotgb_",
+      "name": "Exquisite Surprise Doll",
+      "path": "resources/item_exquisite_surprise_doll_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.146735+00:00"
+    },
+    {
+      "id": "rock_ripper_snare__lotgb_",
+      "name": "Rock Ripper Snare",
+      "path": "resources/item_rock_ripper_snare_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.184621+00:00"
+    },
+    {
+      "id": "piranha_kiss__lotgb_",
+      "name": "Piranha Kiss",
+      "path": "resources/weapon_piranha_kiss_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "energizing__lotgb_",
+      "name": "Energizing",
+      "path": "resources/item_energizing_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.152290+00:00"
+    },
+    {
+      "id": "fire_and_iceberg__lotgb_",
+      "name": "Fire And Iceberg",
+      "path": "resources/item_fire_and_iceberg_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.156284+00:00"
+    },
+    {
+      "id": "lesser_malleable_mixture__lotgb_",
+      "name": "Lesser Malleable Mixture",
+      "path": "resources/item_lesser_malleable_mixture_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.168660+00:00"
+    },
+    {
+      "id": "imprint_waffle_iron__lotgb_",
+      "name": "Imprint Waffle Iron",
+      "path": "resources/item_imprint_waffle_iron_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.208098+00:00"
+    },
+    {
+      "id": "major_stanching__lotgb_",
+      "name": "Major Stanching",
+      "path": "resources/item_major_stanching_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.197590+00:00"
+    },
+    {
+      "id": "immovable_arm__lotgb_",
+      "name": "Immovable Arm",
+      "path": "resources/item_immovable_arm_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.161423+00:00"
+    },
+    {
+      "id": "wand_of_thundering_echoes_5th_level_spell__lotgb_",
+      "name": "Wand of Thundering Echoes (5th-level Spell)",
+      "path": "resources/item_wand_of_thundering_echoes_5th_level_spell_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.213715+00:00"
+    },
+    {
+      "id": "major_big_rock_bullet__lotgb_",
+      "name": "Major Big Rock Bullet",
+      "path": "resources/item_major_big_rock_bullet_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.132854+00:00"
+    },
+    {
+      "id": "deadweight_snare__lotgb_",
+      "name": "Deadweight Snare",
+      "path": "resources/item_deadweight_snare_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.141129+00:00"
+    },
+    {
+      "id": "snagging__lotgb_",
+      "name": "Snagging",
+      "path": "resources/item_snagging_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.191510+00:00"
+    },
+    {
+      "id": "alluring_scarf__lotgb_",
+      "name": "Alluring Scarf",
+      "path": "resources/item_alluring_scarf_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.128669+00:00"
+    },
+    {
+      "id": "standard_grade_djezet_alloy_object__lotgb_",
+      "name": "Standard-grade Djezet Alloy Object",
+      "path": "resources/item_standard_grade_djezet_alloy_object_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.143704+00:00"
+    },
+    {
+      "id": "challenging_puzzle_box__lotgb_",
+      "name": "Challenging Puzzle Box",
+      "path": "resources/item_challenging_puzzle_box_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.179658+00:00"
+    },
+    {
+      "id": "feat_running_tackle__lotgb_",
+      "name": "Running Tackle",
+      "path": "resources/feat_running_tackle_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_beacon_mark__lotgb_",
+      "name": "Beacon Mark",
+      "path": "resources/feat_beacon_mark_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "greater_folding_boat__lotgb_",
+      "name": "Greater Folding Boat",
+      "path": "resources/item_greater_folding_boat_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.157934+00:00"
+    },
+    {
+      "id": "follypops_rotters__lotgb_",
+      "name": "Follypops (Rotters)",
+      "path": "resources/item_follypops_rotters_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.158751+00:00"
+    },
+    {
+      "id": "dragon_s_breath_5th_level_spell__lotgb_",
+      "name": "Dragon's Breath (5th-level Spell)",
+      "path": "resources/item_dragon_s_breath_5th_level_spell_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.149068+00:00"
+    },
+    {
+      "id": "cursebreak_bulwark__lotgb_",
+      "name": "Cursebreak Bulwark",
+      "path": "resources/item_cursebreak_bulwark_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.140780+00:00"
+    },
+    {
+      "id": "true_stanching__lotgb_",
+      "name": "True Stanching",
+      "path": "resources/item_true_stanching_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.197721+00:00"
+    },
+    {
+      "id": "hopeful__lotgb_",
+      "name": "Hopeful",
+      "path": "resources/item_hopeful_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.160555+00:00"
+    },
+    {
+      "id": "wand_of_spiritual_warfare_4th_level_spell__lotgb_",
+      "name": "Wand of Spiritual Warfare (4th-level Spell)",
+      "path": "resources/item_wand_of_spiritual_warfare_4th_level_spell_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.210658+00:00"
+    },
+    {
+      "id": "high_grade_inubrix_buckler__lotgb_",
+      "name": "High-grade Inubrix Buckler",
+      "path": "resources/item_high_grade_inubrix_buckler_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.165581+00:00"
+    },
+    {
+      "id": "presentable__lotgb_",
+      "name": "Presentable",
+      "path": "resources/item_presentable_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.178542+00:00"
+    },
+    {
+      "id": "sarkorian_god_caller_garb__lotgb_",
+      "name": "Sarkorian God-caller Garb",
+      "path": "resources/armor_sarkorian_god_caller_garb_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:46.611178+00:00"
+    },
+    {
+      "id": "inubrix_ingot__lotgb_",
+      "name": "Inubrix Ingot",
+      "path": "resources/item_inubrix_ingot_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.163315+00:00"
+    },
+    {
+      "id": "lesser_queasy_lantern__lotgb_",
+      "name": "Lesser Queasy Lantern",
+      "path": "resources/item_lesser_queasy_lantern_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.180177+00:00"
+    },
+    {
+      "id": "toadskin_salve__lotgb_",
+      "name": "Toadskin Salve",
+      "path": "resources/item_toadskin_salve_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.203395+00:00"
+    },
+    {
+      "id": "feat_shining_arms__lotgb_",
+      "name": "Shining Arms",
+      "path": "resources/feat_shining_arms_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "high_grade_djezet_buckler__lotgb_",
+      "name": "High-grade Djezet Buckler",
+      "path": "resources/item_high_grade_djezet_buckler_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.145454+00:00"
+    },
+    {
+      "id": "feat_submission_hold__lotgb_",
+      "name": "Submission Hold",
+      "path": "resources/feat_submission_hold_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "high_grade_abysium_weapon__lotgb_",
+      "name": "High-grade Abysium Weapon",
+      "path": "resources/item_high_grade_abysium_weapon_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.128163+00:00"
+    },
+    {
+      "id": "bloodthirsty__lotgb_",
+      "name": "Bloodthirsty",
+      "path": "resources/item_bloodthirsty_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.134652+00:00"
+    },
+    {
+      "id": "follypops_sizzlers__lotgb_",
+      "name": "Follypops (Sizzlers)",
+      "path": "resources/item_follypops_sizzlers_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.159114+00:00"
+    },
+    {
+      "id": "standard_grade_djezet_shield__lotgb_",
+      "name": "Standard-grade Djezet Shield",
+      "path": "resources/item_standard_grade_djezet_shield_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.145243+00:00"
+    },
+    {
+      "id": "dueling_spear__lotgb_",
+      "name": "Dueling Spear",
+      "path": "resources/weapon_dueling_spear_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_countercharm__lotgb_",
+      "name": "Countercharm",
+      "path": "resources/feat_countercharm_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "dweomerweave_robe__lotgb_",
+      "name": "Dweomerweave Robe",
+      "path": "resources/item_dweomerweave_robe_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.151925+00:00"
+    },
+    {
+      "id": "feat_spell_trickster_dedication__lotgb_",
+      "name": "Spell Trickster Dedication",
+      "path": "resources/feat_spell_trickster_dedication_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "wand_of_spiritual_warfare_8th_level_spell__lotgb_",
+      "name": "Wand of Spiritual Warfare (8th-level Spell)",
+      "path": "resources/item_wand_of_spiritual_warfare_8th_level_spell_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.211696+00:00"
+    },
+    {
+      "id": "reflexive_tattoo__lotgb_",
+      "name": "Reflexive Tattoo",
+      "path": "resources/item_reflexive_tattoo_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.183053+00:00"
+    },
+    {
+      "id": "clockwork_macuahuitl__lotgb_",
+      "name": "Clockwork Macuahuitl",
+      "path": "resources/weapon_clockwork_macuahuitl_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "memory_palace__lotgb_",
+      "name": "Memory Palace",
+      "path": "resources/item_memory_palace_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.170523+00:00"
+    },
+    {
+      "id": "pillow_shield__lotgb_",
+      "name": "Pillow Shield",
+      "path": "resources/item_pillow_shield_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.176763+00:00"
+    },
+    {
+      "id": "periscopic_viewfinder__lotgb_",
+      "name": "Periscopic Viewfinder",
+      "path": "resources/item_periscopic_viewfinder_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.176200+00:00"
+    },
+    {
+      "id": "hongali_hornbow__lotgb_",
+      "name": "Hongali Hornbow",
+      "path": "resources/weapon_hongali_hornbow_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "blocks__lotgb_",
+      "name": "Blocks",
+      "path": "resources/item_blocks_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.134473+00:00"
+    },
+    {
+      "id": "feat_uneasy_rest__lotgb_",
+      "name": "Uneasy Rest",
+      "path": "resources/feat_uneasy_rest_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "tri_bladed_katar__lotgb_",
+      "name": "Tri-bladed Katar",
+      "path": "resources/weapon_tri_bladed_katar_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "moderate_vexing_vapor__lotgb_",
+      "name": "Moderate Vexing Vapor",
+      "path": "resources/item_moderate_vexing_vapor_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.206242+00:00"
+    },
+    {
+      "id": "feat_elbow_breaker__lotgb_",
+      "name": "Elbow Breaker",
+      "path": "resources/feat_elbow_breaker_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "dragon_s_breath_9th_level_spell__lotgb_",
+      "name": "Dragon's Breath (9th-level Spell)",
+      "path": "resources/item_dragon_s_breath_9th_level_spell_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.149737+00:00"
+    },
+    {
+      "id": "high_grade_djezet_shield__lotgb_",
+      "name": "High-grade Djezet Shield",
+      "path": "resources/item_high_grade_djezet_shield_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.145660+00:00"
+    },
+    {
+      "id": "greater_stone_circle__lotgb_",
+      "name": "Greater Stone Circle",
+      "path": "resources/item_greater_stone_circle_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.199085+00:00"
+    },
+    {
+      "id": "reinforced_portable_ram__lotgb_",
+      "name": "Reinforced Portable Ram",
+      "path": "resources/item_reinforced_portable_ram_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.178183+00:00"
+    },
+    {
+      "id": "arctic_vigor__lotgb_",
+      "name": "Arctic Vigor",
+      "path": "resources/item_arctic_vigor_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.130470+00:00"
+    },
+    {
+      "id": "noqual_ingot__lotgb_",
+      "name": "Noqual Ingot",
+      "path": "resources/item_noqual_ingot_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.173285+00:00"
+    },
+    {
+      "id": "djezet_mass__lotgb_",
+      "name": "Djezet Mass",
+      "path": "resources/item_djezet_mass_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.142799+00:00"
+    },
+    {
+      "id": "greater_brooch_of_inspiration__lotgb_",
+      "name": "Greater Brooch Of Inspiration",
+      "path": "resources/item_greater_brooch_of_inspiration_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.136346+00:00"
+    },
+    {
+      "id": "feat_confounding_image__lotgb_",
+      "name": "Confounding Image",
+      "path": "resources/feat_confounding_image_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "dinosaur_boots__lotgb_",
+      "name": "Dinosaur Boots",
+      "path": "resources/item_dinosaur_boots_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.141604+00:00"
+    },
+    {
+      "id": "chakram__lotgb_",
+      "name": "Chakram",
+      "path": "resources/weapon_chakram_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "hauling__lotgb_",
+      "name": "Hauling",
+      "path": "resources/item_hauling_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.160284+00:00"
+    },
+    {
+      "id": "tear_away_clothing__lotgb_",
+      "name": "Tear-away Clothing",
+      "path": "resources/item_tear_away_clothing_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.202621+00:00"
+    },
+    {
+      "id": "major_dragon_s_blood_pudding__lotgb_",
+      "name": "Major Dragon's Blood Pudding",
+      "path": "resources/item_major_dragon_s_blood_pudding_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.148155+00:00"
+    },
+    {
+      "id": "reinforced_surcoat__lotgb_",
+      "name": "Reinforced Surcoat",
+      "path": "resources/item_reinforced_surcoat_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.183268+00:00"
+    },
+    {
+      "id": "basic_corrective_lenses__lotgb_",
+      "name": "Basic Corrective Lenses",
+      "path": "resources/item_basic_corrective_lenses_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.131397+00:00"
+    },
+    {
+      "id": "swarmsuit__lotgb_",
+      "name": "Swarmsuit",
+      "path": "resources/item_swarmsuit_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.201875+00:00"
+    },
+    {
+      "id": "twining_chains__lotgb_",
+      "name": "Twining Chains",
+      "path": "resources/item_twining_chains_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.205391+00:00"
+    },
+    {
+      "id": "enfilading_arrow__lotgb_",
+      "name": "Enfilading Arrow",
+      "path": "resources/item_enfilading_arrow_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.153416+00:00"
+    },
+    {
+      "id": "spiral_rapier__lotgb_",
+      "name": "Spiral Rapier",
+      "path": "resources/weapon_spiral_rapier_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_directed_poison__lotgb_",
+      "name": "Directed Poison",
+      "path": "resources/feat_directed_poison_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "siccatite_chunk__lotgb_",
+      "name": "Siccatite Chunk",
+      "path": "resources/item_siccatite_chunk_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.186167+00:00"
+    },
+    {
+      "id": "feat_master_captivator_spellcasting__lotgb_",
+      "name": "Master Captivator Spellcasting",
+      "path": "resources/feat_master_captivator_spellcasting_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "major_vexing_vapor__lotgb_",
+      "name": "Major Vexing Vapor",
+      "path": "resources/item_major_vexing_vapor_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.206757+00:00"
+    },
+    {
+      "id": "greater_stanching__lotgb_",
+      "name": "Greater Stanching",
+      "path": "resources/item_greater_stanching_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.197457+00:00"
+    },
+    {
+      "id": "feat_tracing_sigil__lotgb_",
+      "name": "Tracing Sigil",
+      "path": "resources/feat_tracing_sigil_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "djezet_dose__lotgb_",
+      "name": "Djezet Dose",
+      "path": "resources/item_djezet_dose_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.144799+00:00"
+    },
+    {
+      "id": "standard_grade_inubrix_weapon__lotgb_",
+      "name": "Standard-grade Inubrix Weapon",
+      "path": "resources/item_standard_grade_inubrix_weapon_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.166124+00:00"
+    },
+    {
+      "id": "poppet__lotgb_",
+      "name": "Poppet",
+      "path": "resources/ancestry_poppet_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "wizard_s_tower__lotgb_",
+      "name": "Wizard's Tower",
+      "path": "resources/item_wizard_s_tower_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.220259+00:00"
+    },
+    {
+      "id": "feat_larcenous_hand__lotgb_",
+      "name": "Larcenous Hand",
+      "path": "resources/feat_larcenous_hand_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "toy_carriage__lotgb_",
+      "name": "Toy Carriage",
+      "path": "resources/item_toy_carriage_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.204264+00:00"
+    },
+    {
+      "id": "griffon_cane__lotgb_",
+      "name": "Griffon Cane",
+      "path": "resources/weapon_griffon_cane_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "greater_skyrider_sword__lotgb_",
+      "name": "Greater Skyrider Sword",
+      "path": "resources/item_greater_skyrider_sword_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.191201+00:00"
+    },
+    {
+      "id": "greater_blast_foot__lotgb_",
+      "name": "Greater Blast Foot",
+      "path": "resources/item_greater_blast_foot_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.133739+00:00"
+    },
+    {
+      "id": "tonfa__lotgb_",
+      "name": "Tonfa",
+      "path": "resources/weapon_tonfa_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_form_lock__lotgb_",
+      "name": "Form Lock",
+      "path": "resources/feat_form_lock_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "major_wovenwood_shield__lotgb_",
+      "name": "Major Wovenwood Shield",
+      "path": "resources/item_major_wovenwood_shield_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.221775+00:00"
+    },
+    {
+      "id": "splint__lotgb_",
+      "name": "Splint",
+      "path": "resources/item_splint_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.192451+00:00"
+    },
+    {
+      "id": "waverider_barding__lotgb_",
+      "name": "Waverider Barding",
+      "path": "resources/item_waverider_barding_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.218354+00:00"
+    },
+    {
+      "id": "popdust__lotgb_",
+      "name": "Popdust",
+      "path": "resources/item_popdust_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.177432+00:00"
+    },
+    {
+      "id": "greater_impossible_cake__lotgb_",
+      "name": "Greater Impossible Cake",
+      "path": "resources/item_greater_impossible_cake_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.162110+00:00"
+    },
+    {
+      "id": "spell_trickster__lotgb_",
+      "name": "Spell Trickster",
+      "path": "resources/archetype_spell_trickster_lotgb.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "greater_wardrobe_stone__lotgb_",
+      "name": "Greater Wardrobe Stone",
+      "path": "resources/item_greater_wardrobe_stone_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.217837+00:00"
+    },
+    {
+      "id": "mudrock_snare__lotgb_",
+      "name": "Mudrock Snare",
+      "path": "resources/item_mudrock_snare_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.172363+00:00"
+    },
+    {
+      "id": "high_grade_noqual_armor__lotgb_",
+      "name": "High-grade Noqual Armor",
+      "path": "resources/item_high_grade_noqual_armor_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.174802+00:00"
+    },
+    {
+      "id": "lotgb",
+      "name": "source_lotgb",
+      "path": "resources/source_source_lotgb.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "feat_wild_lights__lotgb_",
+      "name": "Wild Lights",
+      "path": "resources/feat_wild_lights_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_shiny_button_eyes__lotgb_",
+      "name": "Shiny Button Eyes",
+      "path": "resources/feat_shiny_button_eyes_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "soft_landing__lotgb_",
+      "name": "Soft-landing",
+      "path": "resources/item_soft_landing_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.191817+00:00"
+    },
+    {
+      "id": "feat_scattered_fire__lotgb_",
+      "name": "Scattered Fire",
+      "path": "resources/feat_scattered_fire_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "greater_enveloping_light__lotgb_",
+      "name": "Greater Enveloping Light",
+      "path": "resources/item_greater_enveloping_light_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.154136+00:00"
+    },
+    {
+      "id": "feat_captivator_dedication__lotgb_",
+      "name": "Captivator Dedication",
+      "path": "resources/feat_captivator_dedication_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "clay__lotgb_",
+      "name": "Clay",
+      "path": "resources/item_clay_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.137846+00:00"
+    },
+    {
+      "id": "standard_grade_siccatite_object__lotgb_",
+      "name": "Standard-grade Siccatite Object",
+      "path": "resources/item_standard_grade_siccatite_object_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.187046+00:00"
+    },
+    {
+      "id": "wrestler__lotgb_",
+      "name": "Wrestler",
+      "path": "resources/archetype_wrestler_lotgb.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "earthspeaker_fleshgem__lotgb_",
+      "name": "Earthspeaker Fleshgem",
+      "path": "resources/item_earthspeaker_fleshgem_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.157237+00:00"
+    },
+    {
+      "id": "static_snare__lotgb_",
+      "name": "Static Snare",
+      "path": "resources/item_static_snare_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.198175+00:00"
+    },
+    {
+      "id": "amaranthine_pavise__lotgb_",
+      "name": "Amaranthine Pavise",
+      "path": "resources/item_amaranthine_pavise_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.129715+00:00"
+    },
+    {
+      "id": "juxtaposition_ammunition__lotgb_",
+      "name": "Juxtaposition Ammunition",
+      "path": "resources/item_juxtaposition_ammunition_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.166582+00:00"
+    },
+    {
+      "id": "kraken_s_guard__lotgb_",
+      "name": "Kraken's Guard",
+      "path": "resources/item_kraken_s_guard_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.166999+00:00"
+    },
+    {
+      "id": "reinforced_wheels__lotgb_",
+      "name": "Reinforced Wheels",
+      "path": "resources/item_reinforced_wheels_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.183446+00:00"
+    },
+    {
+      "id": "burning_badger_guts_snare__lotgb_",
+      "name": "Burning Badger Guts Snare",
+      "path": "resources/item_burning_badger_guts_snare_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.136848+00:00"
+    },
+    {
+      "id": "standard_grade_siccatite_weapon__lotgb_",
+      "name": "Standard-grade Siccatite Weapon",
+      "path": "resources/item_standard_grade_siccatite_weapon_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.188373+00:00"
+    },
+    {
+      "id": "games_loaded_dice__lotgb_",
+      "name": "Games (Loaded Dice)",
+      "path": "resources/item_games_loaded_dice_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.159546+00:00"
+    },
+    {
+      "id": "feat_steal_vitality__lotgb_",
+      "name": "Steal Vitality",
+      "path": "resources/feat_steal_vitality_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "wheelbarrow__lotgb_",
+      "name": "Wheelbarrow",
+      "path": "resources/item_wheelbarrow_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.219441+00:00"
+    },
+    {
+      "id": "brooch_of_inspiration__lotgb_",
+      "name": "Brooch Of Inspiration",
+      "path": "resources/item_brooch_of_inspiration_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.136092+00:00"
+    },
+    {
+      "id": "rhino_shot__lotgb_",
+      "name": "Rhino Shot",
+      "path": "resources/item_rhino_shot_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.184265+00:00"
+    },
+    {
+      "id": "feat_reanimating_spark__lotgb_",
+      "name": "Reanimating Spark",
+      "path": "resources/feat_reanimating_spark_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "standard_grade_djezet_armor__lotgb_",
+      "name": "Standard-grade Djezet Armor",
+      "path": "resources/item_standard_grade_djezet_armor_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.144397+00:00"
+    },
+    {
+      "id": "feat_spark_of_independence__lotgb_",
+      "name": "Spark of Independence",
+      "path": "resources/feat_spark_of_independence_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "paired_runes__lotgb_",
+      "name": "Paired Runes",
+      "path": "resources/item_paired_runes_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.175561+00:00"
+    },
+    {
+      "id": "feat_forceful_push__lotgb_",
+      "name": "Forceful Push",
+      "path": "resources/feat_forceful_push_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "dragon_s_breath_2nd_level_spell__lotgb_",
+      "name": "Dragon's Breath (2nd-level Spell)",
+      "path": "resources/item_dragon_s_breath_2nd_level_spell_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.148561+00:00"
+    },
+    {
+      "id": "butchering_axe__lotgb_",
+      "name": "Butchering Axe",
+      "path": "resources/weapon_butchering_axe_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "moderate_queasy_lantern__lotgb_",
+      "name": "Moderate Queasy Lantern",
+      "path": "resources/item_moderate_queasy_lantern_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.180474+00:00"
+    },
+    {
+      "id": "wovenwood_shield_true__lotgb_",
+      "name": "Wovenwood Shield (True)",
+      "path": "resources/item_wovenwood_shield_true_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.221975+00:00"
+    },
+    {
+      "id": "greater_dread__lotgb_",
+      "name": "Greater Dread",
+      "path": "resources/item_greater_dread_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.150833+00:00"
+    },
+    {
+      "id": "standard_grade_inubrix_object__lotgb_",
+      "name": "Standard-grade Inubrix Object",
+      "path": "resources/item_standard_grade_inubrix_object_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.163675+00:00"
+    },
+    {
+      "id": "feat_look_again__lotgb_",
+      "name": "Look Again",
+      "path": "resources/feat_look_again_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_spinebreaker__lotgb_",
+      "name": "Spinebreaker",
+      "path": "resources/feat_spinebreaker_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "mirror_of_sleeping_vigil__lotgb_",
+      "name": "Mirror of Sleeping Vigil",
+      "path": "resources/item_mirror_of_sleeping_vigil_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.171216+00:00"
+    },
+    {
+      "id": "minotaur_chair__lotgb_",
+      "name": "Minotaur Chair",
+      "path": "resources/item_minotaur_chair_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.170925+00:00"
+    },
+    {
+      "id": "pinwheel__lotgb_",
+      "name": "Pinwheel",
+      "path": "resources/item_pinwheel_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.176876+00:00"
+    },
+    {
+      "id": "standard_grade_siccatite_armor__lotgb_",
+      "name": "Standard-grade Siccatite Armor",
+      "path": "resources/item_standard_grade_siccatite_armor_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.187784+00:00"
+    },
+    {
+      "id": "crushing__lotgb_",
+      "name": "Crushing",
+      "path": "resources/item_crushing_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.140433+00:00"
+    },
+    {
+      "id": "rampart_shield__lotgb_",
+      "name": "Rampart Shield",
+      "path": "resources/item_rampart_shield_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.182013+00:00"
+    },
+    {
+      "id": "magnifying_glass_of_elucidation__lotgb_",
+      "name": "Magnifying Glass of Elucidation",
+      "path": "resources/item_magnifying_glass_of_elucidation_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.168419+00:00"
+    },
+    {
+      "id": "wind_catcher__lotgb_",
+      "name": "Wind-catcher",
+      "path": "resources/item_wind_catcher_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.219810+00:00"
+    },
+    {
+      "id": "pocket_gala__lotgb_",
+      "name": "Pocket Gala",
+      "path": "resources/item_pocket_gala_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.177277+00:00"
+    },
+    {
+      "id": "fake_blood_pack__lotgb_",
+      "name": "Fake Blood Pack",
+      "path": "resources/item_fake_blood_pack_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.155431+00:00"
+    },
+    {
+      "id": "greater_brewer_s_regret__lotgb_",
+      "name": "Greater Brewer's Regret",
+      "path": "resources/item_greater_brewer_s_regret_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.135611+00:00"
+    },
+    {
+      "id": "probing_cane__lotgb_",
+      "name": "Probing Cane",
+      "path": "resources/weapon_probing_cane_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "greater_crown_of_the_fire_eater__lotgb_",
+      "name": "Greater Crown Of The Fire Eater",
+      "path": "resources/item_greater_crown_of_the_fire_eater_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.140059+00:00"
+    },
+    {
+      "id": "greater_reading_ring__lotgb_",
+      "name": "Greater Reading Ring",
+      "path": "resources/item_greater_reading_ring_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.182570+00:00"
+    },
+    {
+      "id": "feat_effortless_captivation__lotgb_",
+      "name": "Effortless Captivation",
+      "path": "resources/feat_effortless_captivation_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "vampiric_scythe__lotgb_",
+      "name": "Vampiric Scythe",
+      "path": "resources/item_vampiric_scythe_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.205719+00:00"
+    },
+    {
+      "id": "dragon_s_breath_6th_level_spell__lotgb_",
+      "name": "Dragon's Breath (6th-level Spell)",
+      "path": "resources/item_dragon_s_breath_6th_level_spell_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.149241+00:00"
+    },
+    {
+      "id": "standard_grade_abysium_shield__lotgb_",
+      "name": "Standard-grade Abysium Shield",
+      "path": "resources/item_standard_grade_abysium_shield_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.127292+00:00"
+    },
+    {
+      "id": "staff_of_final_rest__lotgb_",
+      "name": "Staff Of Final Rest",
+      "path": "resources/item_staff_of_final_rest_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.193910+00:00"
+    },
+    {
+      "id": "greater_presentable__lotgb_",
+      "name": "Greater Presentable",
+      "path": "resources/item_greater_presentable_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.178689+00:00"
+    },
+    {
+      "id": "asp_coil__lotgb_",
+      "name": "Asp Coil",
+      "path": "resources/weapon_asp_coil_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "amphibious_chair__lotgb_",
+      "name": "Amphibious Chair",
+      "path": "resources/item_amphibious_chair_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.129965+00:00"
+    },
+    {
+      "id": "wand_of_thundering_echoes_6th_level_spell__lotgb_",
+      "name": "Wand of Thundering Echoes (6th-level Spell)",
+      "path": "resources/item_wand_of_thundering_echoes_6th_level_spell_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.214375+00:00"
+    },
+    {
+      "id": "fine_mask__lotgb_",
+      "name": "Fine Mask",
+      "path": "resources/item_fine_mask_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.169451+00:00"
+    },
+    {
+      "id": "swarmform_collar__lotgb_",
+      "name": "Swarmform Collar",
+      "path": "resources/item_swarmform_collar_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.201649+00:00"
+    },
+    {
+      "id": "anchoring__lotgb_",
+      "name": "Anchoring",
+      "path": "resources/item_anchoring_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.130099+00:00"
+    },
+    {
+      "id": "greater_crushing__lotgb_",
+      "name": "Greater Crushing",
+      "path": "resources/item_greater_crushing_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.140557+00:00"
+    },
+    {
+      "id": "sickle_saber__lotgb_",
+      "name": "Sickle-Saber",
+      "path": "resources/weapon_sickle_saber_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "crown_of_the_fire_eater__lotgb_",
+      "name": "Crown Of The Fire Eater",
+      "path": "resources/item_crown_of_the_fire_eater_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.139827+00:00"
+    },
+    {
+      "id": "lesser_vexing_vapor__lotgb_",
+      "name": "Lesser Vexing Vapor",
+      "path": "resources/item_lesser_vexing_vapor_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.205961+00:00"
+    },
+    {
+      "id": "major_alluring_scarf__lotgb_",
+      "name": "Major Alluring Scarf",
+      "path": "resources/item_major_alluring_scarf_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.129300+00:00"
+    },
+    {
+      "id": "portable_ram__lotgb_",
+      "name": "Portable Ram",
+      "path": "resources/item_portable_ram_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.177915+00:00"
+    },
+    {
+      "id": "dragon_s_breath_3rd_level_spell__lotgb_",
+      "name": "Dragon's Breath (3rd-level Spell)",
+      "path": "resources/item_dragon_s_breath_3rd_level_spell_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.148730+00:00"
+    },
+    {
+      "id": "mirror_robe__lotgb_",
+      "name": "Mirror Robe",
+      "path": "resources/item_mirror_robe_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.171503+00:00"
+    },
+    {
+      "id": "enveloping_light__lotgb_",
+      "name": "Enveloping Light",
+      "path": "resources/item_enveloping_light_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.153843+00:00"
+    },
+    {
+      "id": "standard_grade_inubrix_shield__lotgb_",
+      "name": "Standard-grade Inubrix Shield",
+      "path": "resources/item_standard_grade_inubrix_shield_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.165284+00:00"
+    },
+    {
+      "id": "high_grade_noqual_object__lotgb_",
+      "name": "High-grade Noqual Object",
+      "path": "resources/item_high_grade_noqual_object_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.174186+00:00"
+    },
+    {
+      "id": "major_sulfur_bomb__lotgb_",
+      "name": "Major Sulfur Bomb",
+      "path": "resources/item_major_sulfur_bomb_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.200988+00:00"
+    },
+    {
+      "id": "feat_wheedle_and_jig__lotgb_",
+      "name": "Wheedle And Jig",
+      "path": "resources/feat_wheedle_and_jig_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "drum_of_upheaval__lotgb_",
+      "name": "Drum of Upheaval",
+      "path": "resources/item_drum_of_upheaval_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.151305+00:00"
+    },
+    {
+      "id": "crown_of_insight__lotgb_",
+      "name": "Crown of Insight",
+      "path": "resources/item_crown_of_insight_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.139600+00:00"
+    },
+    {
+      "id": "energy_robe_of_acid__lotgb_",
+      "name": "Energy Robe Of Acid",
+      "path": "resources/item_energy_robe_of_acid_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.153026+00:00"
+    },
+    {
+      "id": "vine_of_roses__lotgb_",
+      "name": "Vine of Roses",
+      "path": "resources/item_vine_of_roses_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.207581+00:00"
+    },
+    {
+      "id": "maestro_s_chair__lotgb_",
+      "name": "Maestro's Chair",
+      "path": "resources/item_maestro_s_chair_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.167602+00:00"
+    },
+    {
+      "id": "standard_grade_siccatite_buckler__lotgb_",
+      "name": "Standard-grade Siccatite Buckler",
+      "path": "resources/armor_standard_grade_siccatite_buckler_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:46.611178+00:00"
+    },
+    {
+      "id": "feat_smoldering_explosion__lotgb_",
+      "name": "Smoldering Explosion",
+      "path": "resources/feat_smoldering_explosion_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "major_fanged__lotgb_",
+      "name": "Major Fanged",
+      "path": "resources/item_major_fanged_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.156074+00:00"
+    },
+    {
+      "id": "wand_of_thundering_echoes_3rd_level_spell__lotgb_",
+      "name": "Wand of Thundering Echoes (3rd-level Spell)",
+      "path": "resources/item_wand_of_thundering_echoes_3rd_level_spell_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.212371+00:00"
+    },
+    {
+      "id": "server_s_stew__lotgb_",
+      "name": "Server's Stew",
+      "path": "resources/item_server_s_stew_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.184973+00:00"
+    },
+    {
+      "id": "shield_augmentation__lotgb_",
+      "name": "Shield Augmentation",
+      "path": "resources/item_shield_augmentation_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.185423+00:00"
+    },
+    {
+      "id": "basic_prosthesis__lotgb_",
+      "name": "Basic Prosthesis",
+      "path": "resources/item_basic_prosthesis_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.132078+00:00"
+    },
+    {
+      "id": "standard_grade_noqual_object__lotgb_",
+      "name": "Standard-grade Noqual Object",
+      "path": "resources/item_standard_grade_noqual_object_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.173727+00:00"
+    },
+    {
+      "id": "dragon_s_breath_1st_level_spell__lotgb_",
+      "name": "Dragon's Breath (1st-level Spell)",
+      "path": "resources/item_dragon_s_breath_1st_level_spell_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.148376+00:00"
+    },
+    {
+      "id": "magnetic_construction_set__lotgb_",
+      "name": "Magnetic Construction Set",
+      "path": "resources/item_magnetic_construction_set_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.167967+00:00"
+    },
+    {
+      "id": "lesser_wovenwood_shield__lotgb_",
+      "name": "Lesser Wovenwood Shield",
+      "path": "resources/item_lesser_wovenwood_shield_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.221178+00:00"
+    },
+    {
+      "id": "feat_drenching_mist__lotgb_",
+      "name": "Drenching Mist",
+      "path": "resources/feat_drenching_mist_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "quick_wig__lotgb_",
+      "name": "Quick Wig",
+      "path": "resources/item_quick_wig_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.181541+00:00"
+    },
+    {
+      "id": "experimental_clothing__lotgb_",
+      "name": "Experimental Clothing",
+      "path": "resources/item_experimental_clothing_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.154456+00:00"
+    },
+    {
+      "id": "major_crown_of_the_fire_eater__lotgb_",
+      "name": "Major Crown Of The Fire Eater",
+      "path": "resources/item_major_crown_of_the_fire_eater_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.140303+00:00"
+    },
+    {
+      "id": "moderate_dragon_s_blood_pudding__lotgb_",
+      "name": "Moderate Dragon's Blood Pudding",
+      "path": "resources/item_moderate_dragon_s_blood_pudding_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.147503+00:00"
+    },
+    {
+      "id": "feat_inescapable_grasp__lotgb_",
+      "name": "Inescapable Grasp",
+      "path": "resources/feat_inescapable_grasp_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_basic_captivator_spellcasting__lotgb_",
+      "name": "Basic Captivator Spellcasting",
+      "path": "resources/feat_basic_captivator_spellcasting_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "bitter__lotgb_",
+      "name": "Bitter",
+      "path": "resources/item_bitter_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.132971+00:00"
+    },
+    {
+      "id": "tar_rocket_snare__lotgb_",
+      "name": "Tar Rocket Snare",
+      "path": "resources/item_tar_rocket_snare_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.202423+00:00"
+    },
+    {
+      "id": "major_toadskin_salve__lotgb_",
+      "name": "Major Toadskin Salve",
+      "path": "resources/item_major_toadskin_salve_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.204060+00:00"
+    },
+    {
+      "id": "high_grade_siccatite_object__lotgb_",
+      "name": "High-grade Siccatite Object",
+      "path": "resources/item_high_grade_siccatite_object_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.187483+00:00"
+    },
+    {
+      "id": "greater_fanged__lotgb_",
+      "name": "Greater Fanged",
+      "path": "resources/item_greater_fanged_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.155867+00:00"
+    },
+    {
+      "id": "bandalore__lotgb_",
+      "name": "Bandalore",
+      "path": "resources/item_bandalore_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.131147+00:00"
+    },
+    {
+      "id": "folding_ladder__lotgb_",
+      "name": "Folding Ladder",
+      "path": "resources/item_folding_ladder_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.158064+00:00"
+    },
+    {
+      "id": "greater_anchoring__lotgb_",
+      "name": "Greater Anchoring",
+      "path": "resources/item_greater_anchoring_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.130271+00:00"
+    },
+    {
+      "id": "standard_grade_abysium_object__lotgb_",
+      "name": "Standard-grade Abysium Object",
+      "path": "resources/item_standard_grade_abysium_object_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.125283+00:00"
+    },
+    {
+      "id": "greater_transposition_ammunition__lotgb_",
+      "name": "Greater Transposition Ammunition",
+      "path": "resources/item_greater_transposition_ammunition_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.205057+00:00"
+    },
+    {
+      "id": "siccatite_ingot__lotgb_",
+      "name": "Siccatite Ingot",
+      "path": "resources/item_siccatite_ingot_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.186606+00:00"
+    },
+    {
+      "id": "avalanche_of_stones_snare__lotgb_",
+      "name": "Avalanche of Stones Snare",
+      "path": "resources/item_avalanche_of_stones_snare_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.130884+00:00"
+    },
+    {
+      "id": "clockwork_spider_bomb__lotgb_",
+      "name": "Clockwork Spider Bomb",
+      "path": "resources/item_clockwork_spider_bomb_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.138359+00:00"
+    },
+    {
+      "id": "marbles__lotgb_",
+      "name": "Marbles",
+      "path": "resources/item_marbles_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.169118+00:00"
+    },
+    {
+      "id": "encompassing_lockpick__lotgb_",
+      "name": "Encompassing Lockpick",
+      "path": "resources/item_encompassing_lockpick_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.152151+00:00"
+    },
+    {
+      "id": "greater_wind_catcher__lotgb_",
+      "name": "Greater Wind-catcher",
+      "path": "resources/item_greater_wind_catcher_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.219951+00:00"
+    },
+    {
+      "id": "standard_grade_abysium_weapon__lotgb_",
+      "name": "Standard-grade Abysium Weapon",
+      "path": "resources/item_standard_grade_abysium_weapon_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.127957+00:00"
+    },
+    {
+      "id": "feat_summon_ensemble__lotgb_",
+      "name": "Summon Ensemble",
+      "path": "resources/feat_summon_ensemble_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "private_workshop__lotgb_",
+      "name": "Private Workshop",
+      "path": "resources/item_private_workshop_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.178929+00:00"
+    },
+    {
+      "id": "high_grade_siccatite_buckler__lotgb_",
+      "name": "High-grade Siccatite Buckler",
+      "path": "resources/armor_high_grade_siccatite_buckler_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:46.611178+00:00"
+    },
+    {
+      "id": "standard_grade_djezet_buckler__lotgb_",
+      "name": "Standard-grade Djezet Buckler",
+      "path": "resources/item_standard_grade_djezet_buckler_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.145035+00:00"
+    },
+    {
+      "id": "minor_wovenwood_shield__lotgb_",
+      "name": "Minor Wovenwood Shield",
+      "path": "resources/item_minor_wovenwood_shield_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.220627+00:00"
+    },
+    {
+      "id": "psychic_brigandine__lotgb_",
+      "name": "Psychic Brigandine",
+      "path": "resources/armor_psychic_brigandine_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:46.611178+00:00"
+    },
+    {
+      "id": "major_brooch_of_inspiration__lotgb_",
+      "name": "Major Brooch Of Inspiration",
+      "path": "resources/item_major_brooch_of_inspiration_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.136617+00:00"
+    },
+    {
+      "id": "called__lotgb_",
+      "name": "Called",
+      "path": "resources/item_called_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.137399+00:00"
+    },
+    {
+      "id": "wand_of_spiritual_warfare_2nd_level_spell__lotgb_",
+      "name": "Wand of Spiritual Warfare (2nd-level Spell)",
+      "path": "resources/item_wand_of_spiritual_warfare_2nd_level_spell_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.209854+00:00"
+    },
+    {
+      "id": "reading_ring__lotgb_",
+      "name": "Reading Ring",
+      "path": "resources/item_reading_ring_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.182276+00:00"
+    },
+    {
+      "id": "high_grade_siccatite_weapon__lotgb_",
+      "name": "High-grade Siccatite Weapon",
+      "path": "resources/item_high_grade_siccatite_weapon_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.188861+00:00"
+    },
+    {
+      "id": "lesser_dragon_s_blood_pudding__lotgb_",
+      "name": "Lesser Dragon's Blood Pudding",
+      "path": "resources/item_lesser_dragon_s_blood_pudding_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.147126+00:00"
+    },
+    {
+      "id": "feat_siphoning_touch__lotgb_",
+      "name": "Siphoning Touch",
+      "path": "resources/feat_siphoning_touch_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "greater_toadskin_salve__lotgb_",
+      "name": "Greater Toadskin Salve",
+      "path": "resources/item_greater_toadskin_salve_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.203723+00:00"
+    },
+    {
+      "id": "high_grade_siccatite_armor__lotgb_",
+      "name": "High-grade Siccatite Armor",
+      "path": "resources/item_high_grade_siccatite_armor_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.188064+00:00"
+    },
+    {
+      "id": "stanching__lotgb_",
+      "name": "Stanching",
+      "path": "resources/item_stanching_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.197308+00:00"
+    },
+    {
+      "id": "raining_knives_snare__lotgb_",
+      "name": "Raining Knives Snare",
+      "path": "resources/item_raining_knives_snare_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.181674+00:00"
+    },
+    {
+      "id": "combat_fleshgem__lotgb_",
+      "name": "Combat Fleshgem",
+      "path": "resources/item_combat_fleshgem_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.156952+00:00"
+    },
+    {
+      "id": "basic_cane__lotgb_",
+      "name": "Basic Cane",
+      "path": "resources/item_basic_cane_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.131277+00:00"
+    },
+    {
+      "id": "lesser_cold_comfort__lotgb_",
+      "name": "Lesser Cold Comfort",
+      "path": "resources/item_lesser_cold_comfort_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.138984+00:00"
+    },
+    {
+      "id": "high_grade_djezet_alloy_object__lotgb_",
+      "name": "High-grade Djezet Alloy Object",
+      "path": "resources/item_high_grade_djezet_alloy_object_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.144142+00:00"
+    },
+    {
+      "id": "greater_wovenwood_shield__lotgb_",
+      "name": "Greater Wovenwood Shield",
+      "path": "resources/item_greater_wovenwood_shield_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.221596+00:00"
+    },
+    {
+      "id": "smoked_goggles__lotgb_",
+      "name": "Smoked Goggles",
+      "path": "resources/item_smoked_goggles_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.191391+00:00"
+    },
+    {
+      "id": "kite__lotgb_",
+      "name": "Kite",
+      "path": "resources/item_kite_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.166684+00:00"
+    },
+    {
+      "id": "greater_big_rock_bullet__lotgb_",
+      "name": "Greater Big Rock Bullet",
+      "path": "resources/item_greater_big_rock_bullet_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.132588+00:00"
+    },
+    {
+      "id": "lady_s_knife__lotgb_",
+      "name": "Lady's Knife",
+      "path": "resources/item_lady_s_knife_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.167334+00:00"
+    },
+    {
+      "id": "wand_of_thundering_echoes_7th_level_spell__lotgb_",
+      "name": "Wand of Thundering Echoes (7th-level Spell)",
+      "path": "resources/item_wand_of_thundering_echoes_7th_level_spell_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.215038+00:00"
+    },
+    {
+      "id": "feat_squirm_free__lotgb_",
+      "name": "Squirm Free",
+      "path": "resources/feat_squirm_free_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "standard_grade_noqual_weapon__lotgb_",
+      "name": "Standard-grade Noqual Weapon",
+      "path": "resources/item_standard_grade_noqual_weapon_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.175032+00:00"
+    },
+    {
+      "id": "greater_alluring_scarf__lotgb_",
+      "name": "Greater Alluring Scarf",
+      "path": "resources/item_greater_alluring_scarf_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.128978+00:00"
+    },
+    {
+      "id": "greater_hauling__lotgb_",
+      "name": "Greater Hauling",
+      "path": "resources/item_greater_hauling_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.160449+00:00"
+    },
+    {
+      "id": "ordinary_mask__lotgb_",
+      "name": "Ordinary Mask",
+      "path": "resources/item_ordinary_mask_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.169294+00:00"
+    },
+    {
+      "id": "standard_grade_siccatite_shield__lotgb_",
+      "name": "Standard-grade Siccatite Shield",
+      "path": "resources/armor_standard_grade_siccatite_shield_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:46.611178+00:00"
+    },
+    {
+      "id": "burnished_plating__lotgb_",
+      "name": "Burnished Plating",
+      "path": "resources/item_burnished_plating_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.137263+00:00"
+    },
+    {
+      "id": "feat_heightened_captivation__lotgb_",
+      "name": "Heightened Captivation",
+      "path": "resources/feat_heightened_captivation_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "stonethroat_ammunition__lotgb_",
+      "name": "Stonethroat Ammunition",
+      "path": "resources/item_stonethroat_ammunition_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.199403+00:00"
+    },
+    {
+      "id": "windup_toy_carriage__lotgb_",
+      "name": "Windup Toy Carriage",
+      "path": "resources/item_windup_toy_carriage_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.204501+00:00"
+    },
+    {
+      "id": "energy_robe_of_electricity__lotgb_",
+      "name": "Energy Robe Of Electricity",
+      "path": "resources/item_energy_robe_of_electricity_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.153255+00:00"
+    },
+    {
+      "id": "lesser_wardrobe_stone__lotgb_",
+      "name": "Lesser Wardrobe Stone",
+      "path": "resources/item_lesser_wardrobe_stone_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.216095+00:00"
+    },
+    {
+      "id": "feat_disengaging_twist__lotgb_",
+      "name": "Disengaging Twist",
+      "path": "resources/feat_disengaging_twist_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "wand_of_spiritual_warfare_6th_level_spell__lotgb_",
+      "name": "Wand of Spiritual Warfare (6th-level Spell)",
+      "path": "resources/item_wand_of_spiritual_warfare_6th_level_spell_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.211194+00:00"
+    },
+    {
+      "id": "abysium_powder__lotgb_",
+      "name": "Abysium Powder",
+      "path": "resources/item_abysium_powder_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.126821+00:00"
+    },
+    {
+      "id": "high_grade_noqual_weapon__lotgb_",
+      "name": "High-grade Noqual Weapon",
+      "path": "resources/item_high_grade_noqual_weapon_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.175253+00:00"
+    },
+    {
+      "id": "high_grade_mithral_waffle_iron__lotgb_",
+      "name": "High-grade Mithral Waffle Iron",
+      "path": "resources/item_high_grade_mithral_waffle_iron_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.208614+00:00"
+    },
+    {
+      "id": "greater_paired_runes__lotgb_",
+      "name": "Greater Paired Runes",
+      "path": "resources/item_greater_paired_runes_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.175827+00:00"
+    },
+    {
+      "id": "dragon_s_breath_7th_level_spell__lotgb_",
+      "name": "Dragon's Breath (7th-level Spell)",
+      "path": "resources/item_dragon_s_breath_7th_level_spell_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.149406+00:00"
+    },
+    {
+      "id": "thrice_fried_mudwings__lotgb_",
+      "name": "Thrice-fried Mudwings",
+      "path": "resources/item_thrice_fried_mudwings_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.203074+00:00"
+    },
+    {
+      "id": "moderate_wovenwood_shield__lotgb_",
+      "name": "Moderate Wovenwood Shield",
+      "path": "resources/item_moderate_wovenwood_shield_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.221399+00:00"
+    },
+    {
+      "id": "dragonfly_potion__lotgb_",
+      "name": "Dragonfly Potion",
+      "path": "resources/item_dragonfly_potion_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.150350+00:00"
+    },
+    {
+      "id": "shade_hat__lotgb_",
+      "name": "Shade Hat",
+      "path": "resources/item_shade_hat_lotgb.rpg",
+      "updated_at": "2026-04-20T18:19:34.185147+00:00"
+    }
+  ]
+}
